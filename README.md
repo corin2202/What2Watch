@@ -7,7 +7,7 @@ The backend code is included, which is optional to the functionality of the app.
 The backend just recommends movies during the movie swiping part and the "For you" section on the home page appears when its live.
 
 To get the app running, you will need to enable usb debugging on your android phone, then get an API key from the TMDB website.
-Go into app/ kotlin + java/ yorin.celland.what2watch/ network/ MovieAPI.kt
+Go into app/src/main/java... network/ MovieAPI.kt
 Go to line 16 and change the api key to the one you generated.
 If you are running on the emulator, change the baseServer url in the same file to 10.0.2.2:5000
 If not then just change the IP to your machines IP
